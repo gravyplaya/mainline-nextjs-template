@@ -6,13 +6,12 @@ import { cn } from "@/lib/utils";
 
 const topItems = [
   {
-    title: "Reusable issue templates.",
-    description:
-      "Draft lightning-fast documents with our Smart Instructions and Templates.",
+    title: "TavonnAI.",
+    description: "Private Offline Uncensored AI Anywhere. ",
     images: [
       {
         src: "/resource-allocation/templates.webp",
-        alt: "Issue template interface",
+        alt: "TavonnAI",
         width: 495,
         height: 186,
       },
@@ -119,7 +118,8 @@ export const ResourceAllocation = () => {
     >
       <div className="">
         <h2 className="container text-center text-3xl tracking-tight text-balance sm:text-4xl md:text-5xl lg:text-6xl">
-          We help businesses and teams elevate their game with AI education, consultation, and development. No fluff, just results. 
+          We help people elevate their game with AI education, consultation, and
+          development. No fluff, just results.
         </h2>
 
         <div className="mt-8 md:mt-12 lg:mt-20">

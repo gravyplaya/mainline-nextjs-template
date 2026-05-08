@@ -12,9 +12,10 @@ const contactInfo = [
     title: "Corporate office",
     content: (
       <p className="text-muted-foreground mt-3">
-        1 Carlsberg Close
+        Muskegon Innovation Hub <br />
+        200 Viridian Dr.
         <br />
-        1260 Hillview, Australia
+        Muskegon, MI 49440
       </p>
     ),
   },
