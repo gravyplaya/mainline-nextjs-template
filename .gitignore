@@ -33,6 +33,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# lead form data (downloaded via /api/submissions, never committed)
+/data
+
 # vercel
 .vercel
 
@@ -40,3 +43,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .qodo
+
+.opencode

@@ -1,11 +1,4 @@
-
-
-import {
-  ArrowRight,
-  Blend,
-  CircleDot,
-  Diamond,
-} from "lucide-react";
+import { ArrowRight, Blend, CircleDot, Diamond } from "lucide-react";
 
 import { DashedLine } from "@/components/dashed-line";
 import { Button } from "@/components/ui/button";
@@ -13,17 +6,20 @@ import { Button } from "@/components/ui/button";
 const features = [
   {
     title: "AI Education",
-    description: "Workshops and training to upskill your team.",
+    description:
+      "Hands-on workshops that make AI a tool for your team — not a threat to it.",
     icon: CircleDot,
   },
   {
     title: "AI Consultation",
-    description: "Strategic guidance for AI implementation.",
+    description:
+      "Practical strategy for putting AI to work in the way you already operate.",
     icon: Blend,
   },
   {
     title: "AI Development",
-    description: "Custom AI solutions tailored to your needs.",
+    description:
+      "Custom AI solutions built around how you actually work — including TavonnAI, our private, offline AI platform.",
     icon: Diamond,
   },
 ];
@@ -34,12 +30,14 @@ export const Hero = () => {
       <div className="container flex flex-col justify-between gap-8 md:gap-14 lg:flex-row lg:gap-20">
         {/* Left side - Main content */}
         <div className="flex-1">
-          <h1 className="text-foreground max-w-160 text-3xl tracking-tight md:text-4xl lg:text-5xl xl:whitespace-nowrap">
-            Empowering Your Future with AI
+          <h1 className="text-foreground max-w-160 text-3xl tracking-tight md:text-4xl lg:text-5xl">
+            AI won&apos;t replace you. We make sure of it.
           </h1>
 
           <p className="text-muted-foreground text-1xl mt-5 md:text-3xl">
-            Unlock next-level productivity and innovation with tailored resources for modern creators, teams, and businesses!
+            Tavonni helps people and teams figure out how to work with AI —
+            through education, consultation, and custom development — so it
+            works for you, not instead of you.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-4 lg:flex-nowrap">

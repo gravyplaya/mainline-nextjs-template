@@ -8,13 +8,12 @@ export function Footer() {
   const navigation = [
     { name: "Product", href: "/#feature-modern-teams" },
     { name: "About Us", href: "/about" },
-    { name: "Pricing", href: "/pricing" },
     { name: "FAQ", href: "/faq" },
     { name: "Contact", href: "/contact" },
   ];
 
   const social = [
-    { name: "Xwitter", href: "https://x.com/ausrobdev" },
+    { name: "X", href: "#" },
     { name: "LinkedIn", href: "#" },
   ];
 
@@ -24,7 +23,7 @@ export function Footer() {
     <footer className="flex flex-col items-center gap-14 pt-28 lg:pt-32">
       <div className="container space-y-3 text-center">
         <h2 className="text-2xl tracking-tight md:text-4xl lg:text-5xl">
-          Got Questions? Let's Co-Create!
+          Got Questions? Let&apos;s Co-Create!
         </h2>
         <p className="text-muted-foreground mx-auto max-w-xl leading-snug text-balance">
           Curious about turning your ideas into scalable AI solutions? <br />
@@ -32,11 +31,11 @@ export function Footer() {
           <br />
           Planning a tech transformation and need expert guidance?
           <br />
-          Reach out and let’s architect your AI-powered future together!
+          Reach out — let&apos;s put AI to work for you, not instead of you.
         </p>
         <div>
           <Button size="lg" className="mt-4" asChild>
-            <a href="#">Contact Us</a>
+            <Link href="/contact">Contact Us</Link>
           </Button>
         </div>
       </div>

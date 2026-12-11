@@ -30,7 +30,7 @@ export const Features = () => {
         <div className="relative flex items-center justify-center">
           <DashedLine className="text-muted-foreground" />
           <span className="bg-muted text-muted-foreground absolute px-3 font-mono text-sm font-medium tracking-wide max-md:hidden">
-            TRANSFORMING BUSINESSES WITH INTELLIGENCE
+            EDUCATION · CONSULTATION · DEVELOPMENT
           </span>
         </div>
 
@@ -40,9 +40,9 @@ export const Features = () => {
             Our Expertise
           </h2>
           <p className="text-muted-foreground leading-snug">
-            We combine deep technical knowledge with strategic insight to deliver
-            AI solutions that drive real value. From training to deployment, we
-            are your partners in innovation.
+            We help you build real AI competence, not buzzword bingo. From
+            hands-on training to sound strategy to shipping custom solutions, we
+            meet you where you are — and get you where you want to be.
           </p>
         </div>
 
@@ -63,7 +63,7 @@ export const Features = () => {
                   </div>
 
                   <Link
-                    href="#"
+                    href="/contact"
                     className={
                       "group flex items-center justify-between gap-4 pe-4 pt-4 md:pe-6 md:pt-6"
                     }

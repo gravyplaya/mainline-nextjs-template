@@ -7,7 +7,8 @@ import { cn } from "@/lib/utils";
 const topItems = [
   {
     title: "TavonnAI.",
-    description: "Private Offline Uncensored AI Anywhere. ",
+    description:
+      "Private AI that runs entirely on your own hardware. No cloud, no accounts, no data leaving your hands.",
     images: [
       {
         src: "/resource-allocation/templates.webp",
@@ -22,36 +23,57 @@ const topItems = [
   },
   {
     title: "Simplify your stack.",
-    description: "No more Confluence, SharePoint, or Microsoft Word.",
+    description:
+      "We replace Jira, Notion, Office, and Slack subscriptions with open-source or custom alternatives — more secure, more cost effective, and yours to keep.",
     images: [
-      { src: "/logos/jira.svg", alt: "Jira logo", width: 48, height: 48 },
-      { src: "/logos/excel.svg", alt: "Excel logo", width: 48, height: 48 },
       {
-        src: "/logos/notion.svg",
-        alt: "Notion logo",
-        width: 48,
-        height: 48,
-      },
-      { src: "/logos/word.svg", alt: "Word logo", width: 48, height: 48 },
-      {
-        src: "/logos/monday.svg",
-        alt: "Monday logo",
+        src: "/logos/nextcloud.svg",
+        alt: "Nextcloud logo",
         width: 48,
         height: 48,
       },
       {
-        src: "/logos/drive.svg",
-        alt: "Google Drive logo",
+        src: "/logos/libreoffice.svg",
+        alt: "LibreOffice logo",
         width: 48,
         height: 48,
       },
       {
-        src: "/logos/jira.svg",
-        alt: "Jira logo",
+        src: "/logos/openproject.svg",
+        alt: "OpenProject logo",
         width: 48,
         height: 48,
       },
-      { src: "/logos/asana.svg", alt: "Asana logo", width: 48, height: 48 },
+      {
+        src: "/logos/bookstack.svg",
+        alt: "BookStack logo",
+        width: 48,
+        height: 48,
+      },
+      {
+        src: "/logos/vikunja.svg",
+        alt: "Vikunja logo",
+        width: 48,
+        height: 48,
+      },
+      {
+        src: "/logos/nocodb.svg",
+        alt: "NocoDB logo",
+        width: 48,
+        height: 48,
+      },
+      {
+        src: "/logos/mattermost.svg",
+        alt: "Mattermost logo",
+        width: 48,
+        height: 48,
+      },
+      {
+        src: "/logos/jitsi.svg",
+        alt: "Jitsi logo",
+        width: 48,
+        height: 48,
+      },
     ],
     className:
       "flex-1 [&>.title-container]:mb-5 md:[&>.title-container]:mb-8 md:[&>.title-container]:translate-x-2 xl:[&>.title-container]:translate-x-4 [&>.title-container]:translate-x-0",
@@ -79,7 +101,7 @@ const bottomItems = [
   {
     title: "Vibe Coding Anxiety.",
     description:
-      "Vibe coded a great app but just need to finish it off? Something just not working right? We got you.",
+      "Vibe-coded a great app but can't quite get it over the line? Something not working right? We've got you.",
     images: [
       {
         src: "/resource-allocation/discussions.webp",
@@ -118,8 +140,8 @@ export const ResourceAllocation = () => {
     >
       <div className="">
         <h2 className="container text-center text-3xl tracking-tight text-balance sm:text-4xl md:text-5xl lg:text-6xl">
-          We help people elevate their game with AI education, consultation, and
-          development. No fluff, just results.
+          We help people work with AI — through education, consultation, and
+          development — so it never replaces them. No fluff, just results.
         </h2>
 
         <div className="mt-8 md:mt-12 lg:mt-20">

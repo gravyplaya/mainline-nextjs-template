@@ -10,52 +10,63 @@ import { cn } from "@/lib/utils";
 
 const categories = [
   {
-    title: "Support",
+    title: "Working with AI",
     questions: [
       {
-        question: "How do I update my account without breaking my laptop?",
+        question: "Will AI replace me?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "Not if you know how to use it — that's the whole point of what we do. We teach people and teams to work with AI so it becomes leverage, not a threat. The people most at risk are the ones who never learn, and that's a fixable problem.",
       },
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "Do we need a technical background for your workshops?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "No. We design sessions for the team you actually have — from non-technical staff to senior engineers. Everyone leaves with something they can use the next day.",
       },
       {
-        question: "Are you going to be subsumed by AI?",
+        question:
+          "We've tried AI tools before and nothing stuck. How are you different?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "We start with your real workflows, not tool demos. If AI isn't the right answer for a problem, we'll tell you straight. No fluff, just results.",
       },
     ],
   },
   {
-    title: "Your account",
+    title: "TavonnAI",
     questions: [
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "What is TavonnAI?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "TavonnAI is our private AI platform. It runs entirely on your own hardware with no cloud dependency and no accounts — your data stays with you, full stop.",
       },
       {
-        question: "Are you going to be subsumed by AI?",
+        question: "Does TavonnAI need an internet connection?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "No. Once set up, TavonnAI runs fully offline. That's the point: AI you can trust with sensitive work, anywhere.",
+      },
+      {
+        question: "Can TavonnAI run on the machines we already have?",
+        answer:
+          "In most cases, yes. We'll size it to your hardware during consultation and only recommend upgrades if they're genuinely needed.",
       },
     ],
   },
   {
-    title: "Other questions",
+    title: "Engagements",
     questions: [
       {
-        question: "Is support free, or do I need to Google everything?",
+        question: "How do engagements work?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "We start with a conversation about where you are and where you want to be. From there we propose a plan — a workshop series, a consultation track, a custom build, or a combination.",
       },
       {
-        question: "Are you going to be subsumed by AI?",
+        question: "What does it cost?",
         answer:
-          "Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus voluptates deserunt officia temporibus dignissimos.",
+          "It depends on scope, and we're upfront about it. Tell us your budget and constraints, and we'll tell you honestly what it will get you.",
+      },
+      {
+        question: "Can you help us self-host tools we already use?",
+        answer:
+          "Yes — consolidating subscriptions and moving to self-hosted tools is one of our specialties. We'll find the right setup for your team and budget.",
       },
     ],
   },
@@ -77,15 +88,17 @@ export const FAQ = ({
           <div className="space-y-4">
             {headerTag === "h1" ? (
               <h1 className="text-2xl tracking-tight md:text-4xl lg:text-5xl">
-                Got Questions? Graveyard the Old, Fast-Track the New.
+                Got questions? We&apos;ve got answers.
               </h1>
             ) : (
               <h2 className="text-2xl tracking-tight md:text-4xl lg:text-5xl">
-                Got Questions? Graveyard the Old, Fast-Track the New.
+                Got questions? We&apos;ve got answers.
               </h2>
             )}
             <p className="text-muted-foreground max-w-md leading-snug lg:mx-auto">
-              Ready to say goodbye to legacy systems? Archive what’s holding you back and unleash agile processes designed to spark breakthroughs in education, consultation, and tech development.{" "}
+              Whether you&apos;re upskilling a team, planning a move to private
+              AI, or rescuing a vibe-coded app — we&apos;re happy to talk it
+              through first. No pressure, no jargon.{" "}
               <Link href="/contact" className="underline underline-offset-4">
                 get in touch
               </Link>

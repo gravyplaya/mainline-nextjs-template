@@ -61,27 +61,28 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
+const SITE_URL = "https://tavonni.com";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Tavonni Creative Technologies",
     template: "%s | Tavonni",
   },
   description:
-    "Tavonni Creative Technologies - We help you migrate to new and future technologies.",
+    "Tavonni helps people and teams work with AI — through education, consultation, and custom development — plus TavonnAI, private AI that runs on your own hardware.",
   keywords: [
-    "Next.js",
-    "nextjs template",
-    "nextjs theme",
-    "nextjs starter",
-    "shadcn template",
-    "shadcn theme",
-    "shadcn starter",
-    "tailwind template",
-    "tailwind theme",
-    "tailwind starter",
-    "mdx template",
-    "mdx theme",
-    "mdx starter",
+    "AI consulting",
+    "AI consultation",
+    "AI education",
+    "AI workshops",
+    "AI training for teams",
+    "custom AI development",
+    "private AI",
+    "offline AI",
+    "self-hosted AI",
+    "TavonnAI",
+    "Tavonni",
   ],
   authors: [{ name: "tavonni.com" }],
   creator: "tavonni.com",
@@ -102,26 +103,25 @@ export const metadata: Metadata = {
     shortcut: [{ url: "/favicon/favicon.ico" }],
   },
   openGraph: {
-    title: "Mainline - Modern Next.js Template",
+    title: "Tavonni Creative Technologies",
     description:
-      "A modern Next.js template built with shadcn/ui, Tailwind & MDX. Open source - MIT License.",
-    siteName: "Mainline",
+      "AI education, consultation, and custom development — plus TavonnAI, private AI that runs on your own hardware. We help you work with AI so it won't replace you.",
+    siteName: "Tavonni Creative Technologies",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Mainline - Modern Next.js Template",
+        alt: "Tavonni Creative Technologies",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mainline - Modern Next.js Template",
+    title: "Tavonni Creative Technologies",
     description:
-      "A modern Next.js template built with shadcn/ui, Tailwind & MDX. Open source - MIT License.",
+      "AI education, consultation, and custom development — plus TavonnAI, private AI that runs on your own hardware.",
     images: ["/og-image.jpg"],
-    creator: "@ausrobdev",
   },
 };
 
@@ -132,13 +132,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <script
-          async
-          crossOrigin="anonymous"
-          src="https://tweakcn.com/live-preview.min.js"
-        />
-      </head>
       <body className={`${dmSans.variable} ${inter.variable} antialiased`}>
         <ThemeProvider
           attribute="class"

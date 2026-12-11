@@ -38,8 +38,13 @@ export function ContactForm() {
       email: "",
       company: "",
       employees: "",
+      painPoints: "",
+      aiKnowledge: "",
+      timeline: "",
       message: "",
       agree: false,
+      website: "",
+      startedAt: Date.now(),
     } as unknown as Schema,
   });
   const formAction = useAction(serverAction, {
@@ -95,6 +100,20 @@ export function ContactForm() {
         onSubmit={handleSubmit}
         className="flex w-full flex-col gap-2 space-y-4 rounded-md"
       >
+        {/* Honeypot: invisible to humans, tempting to bots. Enforced server-side. */}
+        <div
+          className="fixed -top-[9999px] -left-[9999px] h-px w-px overflow-hidden"
+          aria-hidden="true"
+        >
+          <label htmlFor="website">Website</label>
+          <input
+            id="website"
+            type="text"
+            tabIndex={-1}
+            autoComplete="off"
+            {...form.register("website")}
+          />
+        </div>
         <FormField
           control={form.control}
           name="name"
@@ -202,6 +221,118 @@ export function ContactForm() {
 
         <FormField
           control={form.control}
+          rules={{ required: true }}
+          name="painPoints"
+          render={({ field }) => (
+            <FormItem>
+              <FormLabel>What are your current pain points? *</FormLabel>
+              <FormControl>
+                <Textarea
+                  {...field}
+                  placeholder="e.g. Repetitive manual work, too many subscriptions, team unsure about AI"
+                  className="resize-none"
+                />
+              </FormControl>
+
+              <FormMessage />
+            </FormItem>
+          )}
+        />
+
+        <FormField
+          control={form.control}
+          rules={{ required: true }}
+          name="aiKnowledge"
+          render={({ field }) => {
+            const options = [
+              {
+                value: "yes",
+                label: "Yes — we know exactly what we need",
+              },
+              {
+                value: "somewhat",
+                label: "Somewhat — we have ideas but need direction",
+              },
+              {
+                value: "no",
+                label: "Not yet — that's why we're reaching out",
+              },
+            ];
+            return (
+              <FormItem className="w-full">
+                <FormLabel>Do you know how AI can help you? *</FormLabel>
+                <Select onValueChange={field.onChange} value={field.value}>
+                  <FormControl>
+                    <SelectTrigger className="w-full">
+                      <SelectValue placeholder="Choose one" />
+                    </SelectTrigger>
+                  </FormControl>
+                  <SelectContent>
+                    {options.map(({ label, value }) => (
+                      <SelectItem key={value} value={value}>
+                        {label}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+
+                <FormMessage />
+              </FormItem>
+            );
+          }}
+        />
+
+        <FormField
+          control={form.control}
+          rules={{ required: true }}
+          name="timeline"
+          render={({ field }) => {
+            const options = [
+              {
+                value: "asap",
+                label: "Yesterday — we're ready now",
+              },
+              {
+                value: "month",
+                label: "Within the next month",
+              },
+              {
+                value: "quarter",
+                label: "This quarter",
+              },
+              {
+                value: "exploring",
+                label: "Just exploring for now",
+              },
+            ];
+            return (
+              <FormItem className="w-full">
+                <FormLabel>
+                  How soon are you looking to get started? *
+                </FormLabel>
+                <Select onValueChange={field.onChange} value={field.value}>
+                  <FormControl>
+                    <SelectTrigger className="w-full">
+                      <SelectValue placeholder="Choose one" />
+                    </SelectTrigger>
+                  </FormControl>
+                  <SelectContent>
+                    {options.map(({ label, value }) => (
+                      <SelectItem key={value} value={value}>
+                        {label}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+
+                <FormMessage />
+              </FormItem>
+            );
+          }}
+        />
+
+        <FormField
+          control={form.control}
           name="message"
           rules={{ required: true }}
           render={({ field }) => (
@@ -233,7 +364,7 @@ export function ContactForm() {
                 />
               </FormControl>
               <div className="space-y-1 leading-none">
-                <FormLabel>I agree to the terms and conditions</FormLabel>
+                <FormLabel>I agree to the Privacy Policy</FormLabel>
 
                 <FormMessage />
               </div>

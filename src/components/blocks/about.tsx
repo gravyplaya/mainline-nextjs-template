@@ -20,13 +20,13 @@ const About = () => {
         <TextSection
           title="The team"
           paragraphs={[
-            "We started building Tavonni in 2015. Every endpoint has been designed from the ground up — with no technical debt or legacy systems. We are purpose-built to power project management innovation for the next hundred years.",
-            "We are 100% founder and team-owned, profitable, and we keep our team lean. Over time, this page will become more polished, but for now, we're focused on delivering for developers.",
-            "If you're interested in building the future of PM, check out our open roles below.",
+            "We started building Tavonni in 2015. Everything we make is designed from the ground up — no technical debt, no legacy baggage, no recycled shortcuts. We build AI that works for the people using it.",
+            "We are 100% founder and team-owned, profitable, and we keep our team lean. We'd rather invest in doing great work than in polishing our own homepage.",
+            "If you're interested in building the future of practical AI, we'd love to hear from you.",
           ]}
           ctaButton={{
-            href: "/careers",
-            text: "View open roles",
+            href: "/contact",
+            text: "Get in touch",
           }}
         />
       </div>
@@ -35,8 +35,8 @@ const About = () => {
       <div className="flex flex-col gap-8 lg:gap-16 xl:gap-20">
         <TextSection
           paragraphs={[
-            "At Tavonni, we are dedicated to transforming the way teams plan, execute, and deliver projects. Our mission is to provide our customers with an unbeatable edge over delays, inefficiencies, and disorganisation through actionable insights and seamless collaboration. We'll stop at nothing to give you the tools you need to get every project across the finish line.",
-            "We're customer-obsessed — investing the time to understand every aspect of your workflow so that we can help you operate better than ever before. We're all in this together because your success is our success. In our history as a company, we've never lost a customer, because when your projects succeed, so do we.",
+            "At Tavonni, we're dedicated to helping people and teams work with AI — so it amplifies them instead of replacing them. Our mission is to give our customers a real edge: practical AI skills, sound strategy, and tools that fit the way you actually work.",
+            "We're customer-obsessed — investing the time to understand every aspect of your workflow so we can help you operate better than ever before. We're all in this together because your success is our success. In our history as a company, we've never lost a customer, because when you succeed with AI, so do we.",
           ]}
         />
         <ImageSection

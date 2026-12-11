@@ -21,24 +21,25 @@ import { cn } from "@/lib/utils";
 
 const ITEMS = [
   {
-    label: "Features",
-    href: "#features",
+    label: "Services",
+    href: "#services",
     dropdownItems: [
       {
-        title: "Modern product teams",
+        title: "AI Services",
         href: "/#feature-modern-teams",
         description:
-          "Mainline is built on the habits that make the best product teams successful",
+          "Education, consultation, and custom development that help your team work with AI — not compete against it.",
       },
       {
-        title: "Resource Allocation",
+        title: "TavonnAI & Solutions",
         href: "/#resource-allocation",
-        description: "We help creative businesses and teams elevate their game with AI education, consultation, and development. No fluff, just results. ",
+        description:
+          "Private, offline AI that runs on your hardware, plus custom builds that simplify your stack and fit your budget.",
       },
     ],
   },
+  { label: "Products", href: "/products" },
   { label: "About Us", href: "/about" },
-  // { label: "Pricing", href: "/pricing" },
   // { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
 ];
@@ -119,11 +120,6 @@ export const Navbar = () => {
         {/* Auth Buttons */}
         <div className="flex items-center gap-2.5">
           <ThemeToggle />
-          {/* <Link href="/login" className="max-lg:hidden">
-            <Button variant="outline">
-              <span className="relative z-10">Login</span>
-            </Button>
-          </Link> */}
 
           {/* Hamburger Menu Button (Mobile Only) */}
           <button

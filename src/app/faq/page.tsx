@@ -2,8 +2,15 @@ import React from "react";
 
 import { Background } from "@/components/background";
 import { FAQ } from "@/components/blocks/faq";
-import { Testimonials } from "@/components/blocks/testimonials";
 import { DashedLine } from "@/components/dashed-line";
+
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "FAQ",
+  description:
+    "Answers about working with AI, TavonnAI, and how Tavonni engagements work.",
+};
 
 const Page = () => {
   return (

@@ -14,8 +14,7 @@ export default function Home() {
       </Background>
       {/* <Testimonials /> */}
       <Background variant="bottom">
-        {''}
-        {/* <Pricing /> */}
+        {""}
         {/* <FAQ /> */}
       </Background>
     </>

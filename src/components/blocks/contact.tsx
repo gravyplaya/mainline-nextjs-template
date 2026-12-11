@@ -2,8 +2,6 @@ import React from "react";
 
 import Link from "next/link";
 
-import { Facebook, Linkedin, Twitter } from "lucide-react";
-
 import { ContactForm } from "@/components/blocks/contact-form";
 import { DashedLine } from "@/components/dashed-line";
 
@@ -23,46 +21,35 @@ const contactInfo = [
     title: "Email us",
     content: (
       <div className="mt-3">
-        <div>
-          <p className="">Careers</p>
-          <Link
-            href="mailto:careers@example.com"
-            className="text-muted-foreground hover:text-foreground"
-          >
-            careers@example.com
-          </Link>
-        </div>
-        <div className="mt-1">
-          <p className="">Press</p>
-          <Link
-            href="mailto:press@example.com"
-            className="text-muted-foreground hover:text-foreground"
-          >
-            press@example.com
-          </Link>
-        </div>
-      </div>
-    ),
-  },
-  {
-    title: "Follow us",
-    content: (
-      <div className="mt-3 flex gap-6 lg:gap-10">
-        <Link href="#" className="text-muted-foreground hover:text-foreground">
-          <Facebook className="size-5" />
-        </Link>
         <Link
-          href="https://x.com/ausrobdev"
+          href="mailto:hello@tavonni.com"
           className="text-muted-foreground hover:text-foreground"
         >
-          <Twitter className="size-5" />
-        </Link>
-        <Link href="#" className="text-muted-foreground hover:text-foreground">
-          <Linkedin className="size-5" />
+          hello@tavonni.com
         </Link>
       </div>
     ),
   },
+  // TODO: re-enable once real social profiles are live
+  // {
+  //   title: "Follow us",
+  //   content: (
+  //     <div className="mt-3 flex gap-6 lg:gap-10">
+  //       <Link href="#" className="text-muted-foreground hover:text-foreground">
+  //         <Facebook className="size-5" />
+  //       </Link>
+  //       <Link
+  //         href="https://x.com/ausrobdev"
+  //         className="text-muted-foreground hover:text-foreground"
+  //       >
+  //         <Twitter className="size-5" />
+  //       </Link>
+  //       <Link href="#" className="text-muted-foreground hover:text-foreground">
+  //         <Linkedin className="size-5" />
+  //       </Link>
+  //     </div>
+  //   ),
+  // },
 ];
 
 export default function Contact() {
@@ -73,7 +60,8 @@ export default function Contact() {
           Contact us
         </h1>
         <p className="text-muted-foreground mt-4 text-center leading-snug font-medium lg:mx-auto">
-          Hopefully this form gets through our spam filters.
+          Tell us where you&apos;re stuck — workshops, strategy, custom builds,
+          or TavonnAI. We&apos;ll help you get unstuck.
         </p>
 
         <div className="mt-10 flex justify-between gap-8 max-sm:flex-col md:mt-14 lg:mt-20 lg:gap-12">
